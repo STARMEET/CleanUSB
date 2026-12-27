@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>CleanUSB</AssemblyName>
+    <Version>0.2.0</Version>
+    <Company>STARMEET</Company>
+    <Product>CleanUSB</Product>
+    <Description>Windows installation media preparation tool (preview)</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <StartupObject>CleanUSB.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../CleanUSB.Core/CleanUSB.Core.csproj" />
+  </ItemGroup>
+</Project>
