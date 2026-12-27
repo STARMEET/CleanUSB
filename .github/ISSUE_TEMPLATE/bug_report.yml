@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a reproducible problem without personal data
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: CleanUSB and Windows versions
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Use synthetic paths; do not include passwords, personal information or full logs.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
